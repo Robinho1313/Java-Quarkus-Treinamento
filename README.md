@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # java-quarkus-treinamento
 
 This project uses Quarkus, the Supersonic Subatomic Java Framework.
@@ -60,3 +61,7 @@ If you want to learn more about building native executables, please consult <htt
 Easily start your REST Web Services
 
 [Related guide section...](https://quarkus.io/guides/getting-started-reactive#reactive-jax-rs-resources)
+=======
+# Java-Quarkus-Treinamento
+Treinamento Java com Quarkus
+>>>>>>> bbc872d16e14fd9954c9a6d836ff119e31ec322e
